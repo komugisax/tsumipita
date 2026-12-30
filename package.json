@@ -1,8 +1,0 @@
-{
-  "dependencies": {
-    "esbuild": "^0.28.2",
-    "lucide": "^1.96.0",
-    "playwright": "^1.66.1",
-    "three": "^0.160.1"
-  }
-}
